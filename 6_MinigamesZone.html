@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi - Minigame Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0099ff",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#121012",
+                        "card-dark": "#413E40",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: 100dvh;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-full min-h-screen w-full flex-col">
+<div class="flex-grow pb-24">
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-white flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">arrow_back</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Minigame Hub</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<div class="px-4 py-3 sticky top-[72px] z-10 bg-background-dark">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-white/60 flex border-none bg-card-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-card-dark focus:border-none h-full placeholder:text-white/60 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search for a minigame..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 p-4 overflow-x-auto sticky top-[132px] z-10 bg-background-dark no-scrollbar">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">New</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Popular</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Puzzle</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Strategy</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-dark pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Arcade</p>
+</div>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of a crypto coin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8xmLvgBSJ-UW9rdcL62xig123pW-p5LvCIs-_GJRCOFg1vEJIppq8AQvC1mAAx2RUYVvgXs5G5IHwv-VyLIXXYB6RY7uBp7e7mv2bqgf2s0QxpDXmfud3jVpu54ESeONQ4XGgVu_8g0an3bvONzFip2zc8M-yW0ByJuDhJbEGzJeg0bBWEpRsMtPbryOWDSzVx4AKxlAFI-zI8r_4CIrfAMCnZYq4o3Wx6-qknzdweHkxziGZyBhIjC8L_QS9jxRsX6bB-6-f5IKg"/>
+<div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded-full">New</div>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">Crypto Craze</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">Collect falling crypto coins in this fast-paced arcade game.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of DeFi charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPLEDlESjg7a_9_rVcxZnU__dZXPLKHdYBffp949z9hFrQODubHA23GBMxd1w20J6XV84eo6sFwxfxa-rjmKo0cQlA-nnwVrG32FTCJAGmXn2zDxDEQnFDyNnwSb-SVRZoCMEZGuREK463k0e1X-qp5uKk9SvlFmG7cp_17t_iGbkVeZ_eGZ6ILtKTDvHRs80Ke2k-czDue3ZF9aKWnnlWG_gEGzS38Jf9JCXwmnZ3TPpGXZ0tUfIqBGDWOzNKusb1IZN791L829u_"/>
+<div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded-full">Popular</div>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">DeFi Dash</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">Navigate the world of decentralized finance in this strategy game.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of blockchain blocks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpMzrxFinVzUDGtAsb2X_h4LIi5sFdHACSkucJV3Iv2nH5sYQNGWPDk1nJJJHwPLl3iJGAsQa9tkTsp0schLwymiZPdmo-OqKngSkglhH_FUNnZIA0GLElWN1oexPESidDPtgSLaPEEECxlk5icDEYX782fiPjcsNdMiGG4N0i0yAeKcOZZRalx4LTujMx7CU34Jz825RRBCaYEKXyAN9FdPbIHZgPFcLoM5GaBtpTc4cNivjyQXQ65hSifrrVibJXh7X5oUjTTrF5"/>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">Blockchain Builder</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">Construct the most secure blockchain in this puzzle challenge.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of an NFT" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkZxDIE1XD6AV7KFsnlqMcN523sf5m_AIix4qzCWXtkPvCV9bejP3J9NMLgbY0k5h8rciLvdHEY3aqpwCNVgLkpjdqKFmXCUQoLxQaEe2tmHZoizPj-315R7e-hxk-zBXDjity1c_t5JdIqWtwKKPUePKt63B4gmxMHGbqstf7PiTnWh-wNSNsV7omzUTf7zeedYq2AY2pgvQQxkdJ9ZFyRtro5yle77DKiXs6D5aWCJ15rLRUT3bl5uel1Qnyyq9YiwsMmScHMSkj"/>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">NFT Ninja</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">Slice your way through the NFT market to find rare gems.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of tokens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCDfCATuHUfZJ_XniDockmdsxTIzyJMrFRW9QcBaudFna8Rqk7cfLSjehN81eiHTJxnKBu7hVeZ0JEhL0VYHShAU84aG7q0cImc6GsJxAUeKyD0iJGoLS-G1c0cKMffRrQYmLTUeNsETOlTE1vtT0jf76JcGlFqz8UPnM1T2Cq136saD0NMlzDL_tojpu5ZcjbrwORGHrQlSRUh9XfvJB2t13HGfUWft-xOamSJwBkwxfo8A-MSE0Gb9WtcNQliE8e_vLNcFn4i9y1"/>
+<div class="absolute top-2 left-2 bg-primary text-white text-xs font-bold px-2 py-1 rounded-full">New</div>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">Token Triumph</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">A strategic card game where you battle with different tokens.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-card-dark rounded-xl flex flex-col group">
+<div class="relative">
+<img class="rounded-t-xl aspect-video w-full object-cover" data-alt="Abstract image of a ledger book" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABlDUyu5_dNXb6GMzbRbn25bZWMIni4KaWaHmmSol283WcMcSmPy0VCTzxXaeGHJbZ9idrkyZn4gM1G0TooeOwhlnnnqRGFGygoXKp9h_eNVzxZBGRjB5r9odLVC6Vs386giNGPBPXbvxDaIQf3hAnkrRMZRqDqyzxQZ89Janzt63krQRUJ0b6c3azgOgdxLNr1_fqFoc7nH7hLgPj7mFzOWhlpYLqwBGjCXCtAoesb4zNExpoNdBykpzc3lFz_UgDjFePQKXtr_2V"/>
+</div>
+<div class="p-4 flex-grow flex flex-col">
+<h3 class="text-white text-base font-bold">Ledger Leap</h3>
+<p class="text-white/70 text-sm mt-1 flex-grow">Jump across platforms to balance the distributed ledger.</p>
+<button class="mt-4 w-full bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center justify-center gap-2 group-hover:scale-105 transition-transform">
+                        Play
+                        <span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 flex gap-2 border-t border-card-dark bg-background-dark px-4 pb-3 pt-2">
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-white/60" href="#">
+<span class="material-symbols-outlined text-white/60" style="font-size: 24px;">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+<span class="material-symbols-outlined text-primary" style="font-size: 24px; font-variation-settings: 'FILL' 1;">stadia_controller</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Minigames</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-white/60" href="#">
+<span class="material-symbols-outlined text-white/60" style="font-size: 24px;">wallet</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Wallet</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-white/60" href="#">
+<span class="material-symbols-outlined text-white/60" style="font-size: 24px;">storefront</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Marketplace</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-white/60" href="#">
+<span class="material-symbols-outlined text-white/60" style="font-size: 24px;">account_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+
+</body></html>

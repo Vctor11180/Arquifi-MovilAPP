@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col items-center justify-center bg-background-dark dark group/design-root overflow-x-hidden p-4">
+<div class="flex flex-col items-center justify-center w-full max-w-md space-y-8">
+<!-- Logo -->
+<div class="flex items-center justify-center space-x-2">
+<svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 4v16m8-8H4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="text-white text-3xl font-bold">ArquiFi</span>
+</div>
+<!-- Headline -->
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight text-center">Welcome Back</h1>
+<!-- Form -->
+<div class="w-full space-y-6">
+<!-- Email Field -->
+<div class="flex flex-col min-w-40 flex-1">
+<p class="text-white text-base font-medium leading-normal pb-2">Email Address</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-[#413E40] h-14 placeholder:text-gray-400 p-4 text-base font-normal leading-normal" placeholder="Enter your email" value=""/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col min-w-40 flex-1">
+<p class="text-white text-base font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg bg-[#413E40]">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-transparent h-14 placeholder:text-gray-400 p-4 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<button aria-label="Toggle password visibility" class="text-gray-400 flex items-center justify-center pr-4 rounded-r-lg">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+<a class="text-right text-sm text-gray-400 hover:text-primary mt-2" href="#">Forgot Password?</a>
+</div>
+</div>
+<!-- Login Button -->
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Login</span>
+</button>
+<!-- Social Logins -->
+<div class="flex flex-col items-center space-y-4 w-full">
+<p class="text-gray-400 text-sm">Or continue with</p>
+<div class="flex space-x-4">
+<button class="flex items-center justify-center w-12 h-12 bg-[#413E40] rounded-full hover:bg-[#5a5658] transition-colors">
+<img class="w-6 h-6" data-alt="Google logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYgRLQlIc1kzp36tnV8hvNkmNWEdynt91uvMPS407jWiVDvnPSwJUUGqCsK_PWYUb9uZZGZ16NzwwxKRN7N6TcomeU422g1UF_ArDhH7CN1zHWn7nn0rPwpP4jUZbAUXEuxL7kF8vOIPulJMMhs8DUBRCseF4dh2peu8dOdKe6X2k9X4Uypal7iG7aBM24DFqjoRMAtOCXLlNd8-AxNUbC1BLFbsqMpAlikisg63iDJP6nyPSkR5G4djXF3yYrPL2bZcPIqXbBOCAi"/>
+</button>
+<button class="flex items-center justify-center w-12 h-12 bg-[#413E40] rounded-full hover:bg-[#5a5658] transition-colors">
+<img class="w-6 h-6 invert" data-alt="Apple logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC690m0BTv8ZlGGPsCpWg_9tzs6Ij19_Py4-fPKORNwlgIxpDgKegrXeO9t-sd2cPJDx9e3RO1LriH8nF_fSS_rTXIDMtX3v6tNnnAYYuAvjtxkb3VFm3HJBreyXmkY61L3ABpbC4CF1z1uTM-7m6plZHdgRNDxaGf-dtQG5g6yqghXc8qOrwGcHfBGdZgU4AmFSg_20otpc2VjbHgLovhcrGjOz71xkkbmAdp0TAa61x8ROm9xgcib34aq6aKiw_VNL-R0nbRPzz8D"/>
+</button>
+</div>
+</div>
+<!-- Secondary CTA -->
+<p class="text-center text-white">
+      New to ArquiFi? <a class="font-bold text-primary hover:underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</body></html>

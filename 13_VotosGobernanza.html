@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi - Governance Voting</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden">
+<header class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<button class="text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Governance</h1>
+<div class="flex size-12 shrink-0 items-center"></div>
+</header>
+<main class="flex-1">
+<div class="flex px-4 py-3 sticky top-[72px] bg-background-dark z-10">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-[#2a272a] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,153,255,0.5)] has-[:checked]:text-white text-white/70 text-sm font-medium leading-normal">
+<span class="truncate">Active</span>
+<input checked="" class="invisible w-0" name="proposals-filter" type="radio" value="Active"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,153,255,0.5)] has-[:checked]:text-white text-white/70 text-sm font-medium leading-normal">
+<span class="truncate">Completed</span>
+<input class="invisible w-0" name="proposals-filter" type="radio" value="Completed"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,153,255,0.5)] has-[:checked]:text-white text-white/70 text-sm font-medium leading-normal">
+<span class="truncate">Upcoming</span>
+<input class="invisible w-0" name="proposals-filter" type="radio" value="Upcoming"/>
+</label>
+</div>
+</div>
+<div class="p-4 space-y-4">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-[#413E40]">
+<div class="flex flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex justify-between items-start">
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Adjust Staking Rewards</h2>
+<span class="text-xs font-medium text-green-400 bg-green-400/20 px-2 py-1 rounded-full">Passing</span>
+</div>
+<p class="text-white/80 text-sm font-normal leading-normal">A short, easy-to-understand summary of the proposal's purpose and potential impact on the ecosystem.</p>
+</div>
+<div class="flex flex-col gap-4 p-4 border-t border-white/10">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">For</p>
+<p class="text-white text-sm font-bold">72%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-primary" style="width: 72%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">Against</p>
+<p class="text-white text-sm font-bold">28%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-white/40" style="width: 28%;"></div>
+</div>
+</div>
+<div class="flex flex-1 gap-3 flex-wrap justify-start pt-2">
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Vote For</span>
+</button>
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Vote Against</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-[#413E40]">
+<div class="flex flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex justify-between items-start">
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Integrate New Protocol</h2>
+<span class="text-xs font-medium text-yellow-400 bg-yellow-400/20 px-2 py-1 rounded-full">Active</span>
+</div>
+<p class="text-white/80 text-sm font-normal leading-normal">Summary of the proposal to integrate a new lending and borrowing protocol into the ArquiFi ecosystem.</p>
+</div>
+<div class="flex flex-col gap-4 p-4 border-t border-white/10">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">For</p>
+<p class="text-white text-sm font-bold">45%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-primary" style="width: 45%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">Against</p>
+<p class="text-white text-sm font-bold">55%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-white/40" style="width: 55%;"></div>
+</div>
+</div>
+<div class="flex flex-1 gap-3 flex-wrap justify-start pt-2">
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Vote For</span>
+</button>
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Vote Against</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-[#413E40]">
+<div class="flex flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex justify-between items-start">
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Community Grant Allocation</h2>
+<span class="text-xs font-medium text-gray-400 bg-gray-400/20 px-2 py-1 rounded-full">Ended</span>
+</div>
+<p class="text-white/80 text-sm font-normal leading-normal">Proposal for allocating funds from the community treasury to support new projects building on ArquiFi.</p>
+</div>
+<div class="flex flex-col gap-4 p-4 border-t border-white/10">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">For</p>
+<p class="text-white text-sm font-bold">85%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-primary" style="width: 85%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<p class="text-white text-sm font-medium leading-normal">Against</p>
+<p class="text-white text-sm font-bold">15%</p>
+</div>
+<div class="rounded-full bg-white/20 h-2">
+<div class="h-2 rounded-full bg-white/40" style="width: 15%;"></div>
+</div>
+</div>
+<p class="text-center text-white/60 text-sm pt-2">Voting has ended for this proposal.</p>
+</div>
+</div>
+</div>
+</main>
+<button class="fixed bottom-6 right-6 flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</body></html>

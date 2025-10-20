@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi User Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1b23",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gradient-to-b from-[#121012] to-[#0099FF]">
+<div class="relative flex h-auto min-h-screen w-full flex-col font-display dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white text-2xl">arrow_back</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Profile</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white text-2xl">settings</span>
+</button>
+</div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-2 border-primary" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDe8kZLzcWMk79lXuQx3NhTlZxrsnX-gsaVwRqupCLas65J5Lf-1jMHsgWKGMG3e0dRocZL73iYPMzI4UuxFw9ph6xcazPl9drdWptREsCTLfvah37bPKFzOB02TnJ3BwVxu4x3b6KEA2S3wQLY6sdhbtngwXN6W4XYnB6RjfwjxEFiPc4-aW9oLkp-Ah5ux8TlQWW-aBtmuqV-RQNozMgdhhhtgYoIn-n_QCa_SVRW0brmuzLQa7LQP8lfqEa65kugINa_X05q2Oze");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Satoshi Nakamoto</p>
+<p class="text-white/70 text-base font-normal leading-normal text-center">@satoshin</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Body Text (Bio) -->
+<p class="text-white text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">
+      GM, frens! I'm Satoshi, a crypto enthusiast on a mission to explore the decentralized future. Join me as I share my insights, discoveries, and the occasional meme. Let's build the future of finance together, one block at a time!
+    </p>
+<!-- Profile Stats -->
+<div class="flex flex-wrap gap-3 px-4 py-3">
+<div class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-primary/50 bg-white/5 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight">1.2M</p>
+<div class="flex items-center gap-2"><p class="text-white/70 text-sm font-normal leading-normal">Followers</p></div>
+</div>
+<div class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-primary/50 bg-white/5 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight">1,024</p>
+<div class="flex items-center gap-2"><p class="text-white/70 text-sm font-normal leading-normal">Following</p></div>
+</div>
+<div class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-primary/50 bg-white/5 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight">256</p>
+<div class="flex items-center gap-2"><p class="text-white/70 text-sm font-normal leading-normal">Posts</p></div>
+</div>
+</div>
+<!-- Progress Bar (Reputation) -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex gap-6 justify-between">
+<p class="text-white text-base font-medium leading-normal">Reputation</p>
+</div>
+<div class="rounded bg-white/20">
+<div class="h-2 rounded bg-primary" style="width: 60%;"></div>
+</div>
+<p class="text-white/70 text-sm font-normal leading-normal">Level 5</p>
+</div>
+<!-- Badges Section -->
+<div class="px-4 py-3">
+<h3 class="text-white text-lg font-bold mb-3">Badges</h3>
+<div class="flex gap-4 overflow-x-auto pb-2">
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center bg-white/10">
+<span class="material-symbols-outlined text-white text-3xl">emoji_events</span>
+</div>
+<p class="text-white/70 text-xs">Pioneer</p>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center bg-white/10">
+<span class="material-symbols-outlined text-white text-3xl">local_fire_department</span>
+</div>
+<p class="text-white/70 text-xs">Hot Streak</p>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center bg-white/10">
+<span class="material-symbols-outlined text-white text-3xl">school</span>
+</div>
+<p class="text-white/70 text-xs">Scholar</p>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center bg-white/10">
+<span class="material-symbols-outlined text-white text-3xl">hub</span>
+</div>
+<p class="text-white/70 text-xs">Connector</p>
+</div>
+<div class="flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full border-2 border-primary/50 flex items-center justify-center bg-white/5">
+<span class="material-symbols-outlined text-white/50 text-3xl">lock</span>
+</div>
+<p class="text-white/50 text-xs">Locked</p>
+</div>
+</div>
+</div>
+<!-- Tab Navigation -->
+<div class="px-4 border-b border-white/10 mt-4">
+<nav class="flex space-x-8">
+<a class="text-white font-semibold py-3 border-b-2 border-primary" href="#">Posts</a>
+<a class="text-white/70 hover:text-white py-3" href="#">Achievements</a>
+<a class="text-white/70 hover:text-white py-3" href="#">Wallet</a>
+</nav>
+</div>
+<!-- Content Area -->
+<div class="p-4 space-y-4">
+<div class="rounded-xl bg-white/5 p-4">
+<p class="text-white">Just minted my first NFT on the ArquiFi platform! The future is now. #NFT #Crypto #DeFi</p>
+<p class="text-xs text-white/50 mt-2">2 hours ago</p>
+</div>
+<div class="rounded-xl bg-white/5 p-4">
+<p class="text-white">Exploring the new DeFi protocols. The potential for passive income is staggering. DYOR but get excited!</p>
+<p class="text-xs text-white/50 mt-2">1 day ago</p>
+</div>
+<div class="rounded-xl bg-white/5 p-4">
+<p class="text-white">Big shoutout to the ArquiFi dev team for the smooth UI/UX. Making crypto accessible for everyone. 🚀</p>
+<p class="text-xs text-white/50 mt-2">3 days ago</p>
+</div>
+</div>
+</div>
+</body></html>

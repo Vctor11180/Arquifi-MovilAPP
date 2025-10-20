@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi - DeFi Wallet</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">account_balance_wallet</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">DeFi Wallet</h2>
+<div class="flex size-12 shrink-0 items-center justify-center">
+</div>
+</div>
+<!-- Balance Card -->
+<div class="px-4 pt-4">
+<div class="flex flex-col items-start justify-start rounded-lg bg-[#1a181a] p-6">
+<p class="text-[#9aaebc] text-sm font-normal leading-normal">Total Balance</p>
+<p class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] mt-1">$1,234.56</p>
+<div class="flex items-end gap-3 justify-between mt-1"><p class="text-green-400 text-base font-normal leading-normal">+$56.78 (+4.8%) Today</p></div>
+</div>
+</div>
+<!-- Performance Graph & Timeframe Selector -->
+<div class="flex flex-col px-4 pt-6">
+<div class="flex gap-3 pb-3 flex-wrap">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 pl-4 pr-4 cursor-pointer"><p class="text-primary text-sm font-medium leading-normal">24h</p></div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#27323a] pl-4 pr-4 cursor-pointer"><p class="text-white text-sm font-medium leading-normal">7d</p></div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#27323a] pl-4 pr-4 cursor-pointer"><p class="text-white text-sm font-medium leading-normal">30d</p></div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#27323a] pl-4 pr-4 cursor-pointer"><p class="text-white text-sm font-medium leading-normal">All</p></div>
+</div>
+<div class="flex min-w-72 flex-1 flex-col gap-2">
+<div class="flex min-h-[180px] flex-1 flex-col gap-8 py-4">
+<svg fill="none" height="148" preserveaspectratio="none" viewbox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear_1131_5935)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="white" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_1131_5935" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#0099ff" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="#121012" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-around">
+<p class="text-[#9aaebc] text-[13px] font-bold leading-normal tracking-[0.015em]">10am</p>
+<p class="text-[#9aaebc] text-[13px] font-bold leading-normal tracking-[0.015em]">12pm</p>
+<p class="text-[#9aaebc] text-[13px] font-bold leading-normal tracking-[0.015em]">2pm</p>
+<p class="text-[#9aaebc] text-[13px] font-bold leading-normal tracking-[0.015em]">4pm</p>
+<p class="text-[#9aaebc] text-[13px] font-bold leading-normal tracking-[0.015em]">6pm</p>
+</div>
+</div>
+</div>
+</div>
+<!-- APY Display -->
+<div class="flex items-center justify-center gap-2 pt-2 pb-3">
+<h1 class="text-primary tracking-light text-[40px] font-bold leading-tight">12.5% APY</h1>
+<span class="material-symbols-outlined text-primary/70 text-2xl cursor-pointer">info</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex gap-4 px-4 py-4">
+<button class="flex-1 h-12 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-base">Deposit</button>
+<button class="flex-1 h-12 bg-[#27323a] rounded-lg flex items-center justify-center text-white font-bold text-base">Withdraw</button>
+</div>
+<!-- Asset List -->
+<div class="flex flex-col px-4 pt-4 pb-8 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-white text-lg font-bold">Your Assets</h3>
+<a class="text-primary text-sm font-medium flex items-center gap-1" href="#">
+                Transaction History
+                <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<div class="flex items-center p-3 bg-[#1a181a] rounded-lg">
+<div class="w-10 h-10 rounded-full bg-yellow-500 flex items-center justify-center mr-4">
+<span class="font-bold text-xl text-white">B</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-semibold">Bitcoin</p>
+<p class="text-[#9aaebc] text-sm">0.023 BTC</p>
+</div>
+<div class="text-right">
+<p class="text-white font-semibold">$987.65</p>
+<p class="text-green-400 text-sm">+2.5%</p>
+</div>
+</div>
+<div class="flex items-center p-3 bg-[#1a181a] rounded-lg">
+<div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center mr-4">
+<span class="font-bold text-xl text-white">E</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-semibold">Ethereum</p>
+<p class="text-[#9aaebc] text-sm">0.07 ETH</p>
+</div>
+<div class="text-right">
+<p class="text-white font-semibold">$246.91</p>
+<p class="text-red-400 text-sm">-1.2%</p>
+</div>
+</div>
+<div class="flex items-center p-3 bg-[#1a181a] rounded-lg">
+<div class="w-10 h-10 rounded-full bg-cyan-400 flex items-center justify-center mr-4">
+<span class="font-bold text-xl text-white">A</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-semibold">ArquiFi Token</p>
+<p class="text-[#9aaebc] text-sm">150 ARQ</p>
+</div>
+<div class="text-right">
+<p class="text-white font-semibold">$150.00</p>
+<p class="text-green-400 text-sm">+8.1%</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

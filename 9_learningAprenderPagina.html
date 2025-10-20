@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi Learning Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099FF",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden">
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between">
+<div class="text-white flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Learning Center</h2>
+<div class="size-12 shrink-0"></div>
+</div>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-primary flex border-none bg-[#27323a] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#27323a] focus:border-none h-full placeholder:text-[#9baebb] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal font-display" placeholder="Search for a topic" value=""/>
+</div>
+</label>
+</div>
+<div class="pb-3">
+<div class="flex border-b border-[#3a4a55] px-4 gap-8 overflow-x-auto">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-white pb-[13px] pt-4 shrink-0" href="#">
+<p class="text-white text-sm font-bold leading-normal tracking-[0.015em] font-display">Intro to DeFi</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#9baebb] pb-[13px] pt-4 shrink-0" href="#">
+<p class="text-[#9baebb] text-sm font-bold leading-normal tracking-[0.015em] font-display">Guides</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#9baebb] pb-[13px] pt-4 shrink-0" href="#">
+<p class="text-[#9baebb] text-sm font-bold leading-normal tracking-[0.015em] font-display">Glossary</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#9baebb] pb-[13px] pt-4 shrink-0" href="#">
+<p class="text-[#9baebb] text-sm font-bold leading-normal tracking-[0.015em] font-display">Videos</p>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<div class="flex flex-col gap-4 bg-white rounded-xl p-4">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined" style="font-size: 32px;">auto_stories</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#121012] text-base font-bold leading-normal line-clamp-1 font-display">What is DeFi?</p>
+<p class="text-[#121012] text-sm font-normal leading-normal line-clamp-2 font-display">An introduction to decentralized finance.</p>
+</div>
+</div>
+<div class="w-full overflow-hidden rounded-full bg-gray-200">
+<div class="h-2 rounded-full bg-primary" style="width: 25%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-4 bg-white rounded-xl p-4">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined" style="font-size: 32px;">account_balance_wallet</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#121012] text-base font-bold leading-normal line-clamp-1 font-display">How to set up your wallet</p>
+<p class="text-[#121012] text-sm font-normal leading-normal line-clamp-2 font-display">A step-by-step guide to creating your first wallet.</p>
+</div>
+</div>
+<div class="w-full overflow-hidden rounded-full bg-gray-200">
+<div class="h-2 rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-4 bg-white rounded-xl p-4">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined" style="font-size: 32px;">swap_horiz</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#121012] text-base font-bold leading-normal line-clamp-1 font-display">How to swap tokens</p>
+<p class="text-[#121012] text-sm font-normal leading-normal line-clamp-2 font-display">Learn the basics of token swapping on decentralized exchanges.</p>
+</div>
+</div>
+<div class="w-full overflow-hidden rounded-full bg-gray-200">
+<div class="h-2 rounded-full bg-primary" style="width: 0%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-4 bg-white rounded-xl p-4">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center shrink-0 size-12">
+<span class="material-symbols-outlined" style="font-size: 32px;">play_circle</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#121012] text-base font-bold leading-normal line-clamp-1 font-display">Video: DeFi Explained</p>
+<p class="text-[#121012] text-sm font-normal leading-normal line-clamp-2 font-display">A visual guide to understanding the core concepts of DeFi.</p>
+</div>
+</div>
+<div class="w-full overflow-hidden rounded-full bg-gray-200">
+<div class="h-2 rounded-full bg-primary" style="width: 100%;"></div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi - Global Search</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099FF",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"],
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col dark group/design-root overflow-x-hidden">
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between">
+<div class="text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Information Hub</h2>
+<div class="flex w-12 items-center justify-end">
+</div>
+</div>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-white flex border-none bg-[#413E40] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#413E40] focus:border-none h-full placeholder:text-white/70 px-4 text-base font-normal leading-normal" placeholder="Search for users, posts, coins, news..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 p-4 overflow-x-auto">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<span class="material-symbols-outlined text-primary text-xl">person</span>
+<p class="text-white text-sm font-medium leading-normal">Users</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<span class="material-symbols-outlined text-primary text-xl">article</span>
+<p class="text-white text-sm font-medium leading-normal">Posts</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<span class="material-symbols-outlined text-primary text-xl">school</span>
+<p class="text-white text-sm font-medium leading-normal">Tutorials</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<span class="material-symbols-outlined text-primary text-xl">currency_bitcoin</span>
+<p class="text-white text-sm font-medium leading-normal">Coins</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<span class="material-symbols-outlined text-primary text-xl">newspaper</span>
+<p class="text-white text-sm font-medium leading-normal">News</p>
+</div>
+</div>
+<div class="px-4 py-3 space-y-4">
+<div class="bg-white rounded-lg border-2 border-primary p-4">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">person</span>
+<p class="text-primary text-sm font-bold">User</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="User avatar for Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDI2Q4df_IsvzeVz_OICLoUHLti2xSvuMpWpr__G-Uj6DWQxTMdsZAX7hRudw-fwgS5MAU6NcW-gDuOGWDwmx_jv77LyLtAbmjHSbqWzgyE0LOlDsPgRNgxbRuUIlG8vKEeYzMKBfI9GHux4DVa0pSbl9_N660j2gRaEhvbjR5DYa5CtpfkKwiF8gPvxyWN5q10_ZZyooSlBGWMkEdwYvc5PRRmu1fpOMC5t2Tq61dfe-MxLOH102fwOU7twja2O9XXmd5EOOf6s1ox");'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#333333] text-base font-bold leading-normal">Jane Doe</p>
+<div class="flex items-center text-gray-500 text-sm">
+<span class="material-symbols-outlined text-base text-yellow-500 mr-1">star</span>
+<p class="font-normal leading-normal">Reputation: 1,250</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal w-fit">
+<span class="truncate">Contact</span>
+</button>
+</div>
+</div>
+<div class="bg-white rounded-lg border-2 border-primary p-4">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">article</span>
+<p class="text-primary text-sm font-bold">Post</p>
+</div>
+</div>
+<p class="text-[#333333] text-base font-bold leading-normal mb-2">"DeFi is Revolutionizing Finance..."</p>
+<p class="text-gray-500 text-sm font-normal leading-normal line-clamp-2 mb-3">A deep dive into how decentralized finance is changing the way we think about money, banking, and investment opportunities in the digital age...</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-8 w-8" data-alt="User avatar for John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsH2Q0nsj5vNBebBeQffaO5_cEQRcSPVga4r8o9IHmf481cTCjoLd62rPPubzqJdZXJ0pMyJ4fQJ4IElqdAK0FD0ZOqbTUM_UYy1RQuaT-BN-RQlnizDLN2iLqNER-ufere4OJlg1WfMFuIEScigQwF32bSfCsmIG1ttnhU7rXg7hstvTrBk3Ata3JkEGjFGFn2xVAu6RxB4eGO8gTu2MR11iNYEIIMv_nbL7gna-HWcwvPS5qpRS7blzfjzcxCNkVy5g4nL4LKHfu");'></div>
+<p class="text-gray-500 text-sm">by @john_doe</p>
+</div>
+<div class="text-primary flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg border-2 border-primary p-4">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">school</span>
+<p class="text-primary text-sm font-bold">Tutorial</p>
+</div>
+</div>
+<p class="text-[#333333] text-base font-bold leading-normal mb-2">Guide: Setting up your first DeFi Wallet</p>
+<p class="text-gray-500 text-sm font-normal leading-normal line-clamp-2 mb-3">This step-by-step guide will walk you through creating a secure wallet, understanding private keys, and connecting to decentralized applications...</p>
+<div class="flex justify-end">
+<div class="text-primary flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg border-2 border-primary p-4">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">currency_bitcoin</span>
+<p class="text-primary text-sm font-bold">Coin Price</p>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Bitcoin token logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9DPla1zKq41lmqlZ84VCEFy8gaH0kNsaNcYtOpGfaaE_Y6111dOnfJh5Tj7nkw2D3KmDByQt8-qhqrxKPtEsy2MImCQX9mHvzRSrSWElnyyWb1pr8h6FMnD4zyxXfwofMVOCfGm5gVVlwkq4AK_AcQ86ZIOHUOpIUQ52varXmmLKwDrL5m3WbFbOW0AoxskSfJrwk1ZLUWjX7vIum1ligLQR63Mq9zrOicF7wdanXGMTeersviafFPIZE9mOeyEJou6gWbERTg-DQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-[#333333] text-base font-bold leading-normal">Bitcoin</p>
+<p class="text-gray-500 text-sm font-normal leading-normal">BTC</p>
+</div>
+</div>
+<div class="flex flex-col justify-center items-end">
+<p class="text-[#333333] text-xl font-bold leading-normal">$65,432.10</p>
+<p class="text-green-500 text-sm font-medium leading-normal">+2.5%</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg border-2 border-primary p-4">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">newspaper</span>
+<p class="text-primary text-sm font-bold">News</p>
+</div>
+</div>
+<p class="text-[#333333] text-base font-bold leading-normal mb-2">Headline: Major Tech Firm Adopts Blockchain for Supply Chain Management</p>
+<p class="text-gray-500 text-sm font-normal leading-normal line-clamp-2 mb-3">The move is expected to increase transparency and efficiency, setting a new industry standard. Analysts predict a significant impact on stock prices...</p>
+<div class="flex justify-end">
+<div class="text-primary flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">arrow_forward_ios</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

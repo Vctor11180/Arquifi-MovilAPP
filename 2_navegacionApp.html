@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi Social Feed</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-dark text-white">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex h-16 items-center justify-between bg-background-dark px-4">
+<h1 class="text-2xl font-bold">ArquiFi</h1>
+<button class="text-primary text-base font-bold">Create Post</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-4 pb-28">
+<div class="space-y-4">
+<!-- Post Card 1 -->
+<div class="rounded-xl bg-[#413E40] p-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" data-alt="Laura's avatar, an abstract pattern." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTH846TbjzezarlACwOgJjW7YHTDWx8aoOtO6G25py2DNIt8WDhaoVGK9DNZFGvLZgbmpZBe4OzVvn6aiIcCac2mbTfcc63rEB2kVDVuvyFOeAigblcU6azDCDV65aJ2x-RtVDtz-ogcFw0tEf-z8Bg9zDMWZ7KVGSfQx-y_oznhLhSM4zERsN_WuDhq1TTVrxbmi9iStFWoUACEuyoUUilD_gm9Khd8J2uUZZIfs3PMrP8kvCFK34meIC_LjX1R3pYxHw-X3xFSME");'></div>
+<div class="flex-1">
+<div class="flex items-center gap-x-3">
+<p class="text-sm font-bold text-white">Laura</p>
+<p class="text-sm text-gray-400">2h ago</p>
+</div>
+<p class="mt-1 text-sm text-white">I'm so excited to be part of the ArquiFi community!</p>
+<div class="mt-3 flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">thumb_up</span>
+<p class="text-sm text-gray-400">1.2k</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">chat_bubble_outline</span>
+<p class="text-sm text-gray-400">24</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">share</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Post Card 2 -->
+<div class="rounded-xl bg-[#413E40] p-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" data-alt="Daniel's avatar, an abstract pattern." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCAToeP8qb-zRs9sUcQfkyzm6WErhmfgyCn1uqogFHAtjEUzvOnR8Sppniqu2Gy3FDv7gw7kvxf6aDGs0XiKpGjd92Do9NQZka_SOSK-i_RVGGhY3UdH59eEpJQe12k0iBsG2-y6TSqgUU9nvJm8inRcoXCgx1b1_FMA-L5yr8RT4gom-VHvSgZKq-y-P9BHagtPCKgtDjuSOkzMqqNgIozvSVYWW4wIBPK6ZrVygpGl_oyhQU2mzuiXGR_8KQ31XUUR4BpT5OSxuJW");'></div>
+<div class="flex-1">
+<div class="flex items-center gap-x-3">
+<p class="text-sm font-bold text-white">Daniel</p>
+<p class="text-sm text-gray-400">3h ago</p>
+</div>
+<p class="mt-1 text-sm text-white">Just tried out the new minigame, it's awesome! Highly recommend it.</p>
+<div class="mt-3 flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">thumb_up</span>
+<p class="text-sm text-gray-400">543</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">chat_bubble_outline</span>
+<p class="text-sm text-gray-400">12</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">share</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Educational Snippet -->
+<div class="rounded-xl bg-[#413E40] p-4">
+<div class="flex items-start gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20">
+<span class="material-symbols-outlined text-primary">school</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-x-3">
+<p class="text-sm font-bold text-white">ArquiFi Ed</p>
+</div>
+<p class="mt-1 text-sm text-white">Did you know? DeFi stands for "Decentralized Finance" and refers to financial services on public blockchains, primarily Ethereum.</p>
+<div class="mt-3 flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">thumb_up</span>
+<p class="text-sm text-gray-400">2.1k</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">chat_bubble_outline</span>
+<p class="text-sm text-gray-400">99</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">share</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Post Card 3 -->
+<div class="rounded-xl bg-[#413E40] p-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" data-alt="Sophie's avatar, an abstract pattern." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUvEYeOYnGiwPi-l6erEM2zfoat68PYdXqu_m78EWRrE9_1rJ1-SwNrVJLsqelkHqrcr9spVAUaJ0Lx00wXiOx460n55_u_veN_PwHDM1riSi2yZ8UTZxfgnVT82ZQM55745exlDZ-nOLhhk_AwcWT7cz21XWGtFP4I8Il6Ae6TGSosKkbI0ZhnCNtVOqxz8Nad0jlgdaEBTp0H4cX5HZ26ewkRakvGIb-HViSyBe88Y2dBVMzJTedUkhINkWrfpDdWwp5m1OWQc0D");'></div>
+<div class="flex-1">
+<div class="flex items-center gap-x-3">
+<p class="text-sm font-bold text-white">Sophie</p>
+<p class="text-sm text-gray-400">1d ago</p>
+</div>
+<p class="mt-1 text-sm text-white">Just learned about DeFi concepts, thanks to the educational snippets. Super helpful!</p>
+<div class="mt-3 flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">thumb_up</span>
+<p class="text-sm text-gray-400">87</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">chat_bubble_outline</span>
+<p class="text-sm text-gray-400">5</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">share</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-20 right-4 z-10">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined" style="font-size: 28px;">add</span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-10 flex h-20 items-center justify-around border-t border-gray-800 bg-background-dark">
+<a class="flex flex-col items-center text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs">Feed</span>
+</a>
+<a class="flex flex-col items-center text-gray-400" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="text-xs">Wallet</span>
+</a>
+<a class="flex flex-col items-center text-gray-400" href="#">
+<span class="material-symbols-outlined">sports_esports</span>
+<span class="text-xs">Minigames</span>
+</a>
+<a class="flex flex-col items-center text-gray-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

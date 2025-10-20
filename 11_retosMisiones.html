@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi Mission Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col dark group/design-root overflow-x-hidden">
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white text-3xl">stars</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Mission Center</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white text-2xl">settings</span>
+</button>
+</div>
+</div>
+<div class="flex px-4 py-3 sticky top-[72px] bg-background-dark z-10">
+<div class="flex h-12 flex-1 items-center justify-center rounded-xl bg-[#2a2729] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_10px_rgba(0,153,255,0.5)] text-white text-base font-medium leading-normal transition-colors duration-300">
+<span class="truncate">Daily</span>
+<input checked="" class="invisible w-0" name="challenge_type" type="radio" value="Daily"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_10px_rgba(0,153,255,0.5)] text-gray-400 has-[:checked]:text-white text-base font-medium leading-normal transition-colors duration-300">
+<span class="truncate">Weekly</span>
+<input class="invisible w-0" name="challenge_type" type="radio" value="Weekly"/>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl border border-primary shadow-[0_0_15px_rgba(0,153,255,0.3)] bg-[#413E40]">
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-4">
+<p class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Log in for 3 consecutive days</p>
+<div class="flex flex-col gap-2">
+<p class="text-gray-300 text-base font-normal leading-normal">Log in to ArquiFi for three days in a row to claim your reward.</p>
+<p class="text-gray-300 text-base font-normal leading-normal flex items-center gap-2"><span class="material-symbols-outlined text-primary text-xl">military_tech</span> Reward: 100 XP</p>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex gap-6 justify-between"><p class="text-white text-base font-medium leading-normal">2/3 Days</p></div>
+<div class="rounded-full bg-[#2a2729] h-3 overflow-hidden">
+<div class="h-3 rounded-full bg-primary" style="width: 66%;"></div>
+</div>
+</div>
+<div class="flex items-end gap-3 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-white text-base font-bold leading-normal shadow-[0_0_10px_rgba(0,153,255,0.5)]">
+<span class="truncate">Go</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl border border-primary shadow-[0_0_15px_rgba(0,153,255,0.3)] bg-[#413E40]">
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-4">
+<p class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Complete one lesson</p>
+<div class="flex flex-col gap-2">
+<p class="text-gray-300 text-base font-normal leading-normal">Finish any lesson in the learning module to earn tokens.</p>
+<p class="text-gray-300 text-base font-normal leading-normal flex items-center gap-2"><span class="material-symbols-outlined text-primary text-xl">toll</span> Reward: 50 Tokens</p>
+</div>
+<div class="flex items-end gap-3 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-white text-base font-bold leading-normal shadow-[0_0_10px_rgba(0,153,255,0.5)]">
+<span class="truncate">Go</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl border border-primary shadow-[0_0_15px_rgba(0,153,255,0.3)] bg-[#413E40]">
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-4">
+<p class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Win a minigame</p>
+<div class="flex flex-col gap-2">
+<p class="text-gray-300 text-base font-normal leading-normal">Show your skills and emerge victorious in any of our minigames.</p>
+<p class="text-gray-300 text-base font-normal leading-normal flex items-center gap-2"><span class="material-symbols-outlined text-primary text-xl">emoji_events</span> Reward: Achievement Badge</p>
+</div>
+<div class="flex items-end gap-3 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-white text-base font-bold leading-normal shadow-[0_0_10px_rgba(0,153,255,0.5)]">
+<span class="truncate">Go</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl border border-primary shadow-[0_0_15px_rgba(0,153,255,0.3)] bg-[#413E40] opacity-50">
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-4">
+<p class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">React to 5 posts</p>
+<div class="flex flex-col gap-2">
+<p class="text-gray-300 text-base font-normal leading-normal">Engage with the community by reacting to posts in the social feed.</p>
+<p class="text-gray-300 text-base font-normal leading-normal flex items-center gap-2"><span class="material-symbols-outlined text-primary text-xl">military_tech</span> Reward: 25 XP</p>
+</div>
+<div class="flex items-end gap-3 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-not-allowed items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-gray-500 text-gray-300 text-base font-bold leading-normal" disabled="">
+<span class="truncate">Claimed</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

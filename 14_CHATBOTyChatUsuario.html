@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArquiFi Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=Poppins:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#f5f7f8",
+            "background-dark": "#121012",
+          },
+          fontFamily: {
+            "display": ["Inter", "Poppins", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col dark group/design-root overflow-hidden">
+<div class="flex items-center bg-[#121012] p-4 pb-2 justify-between border-b border-b-[#413e40]">
+<button class="text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">ArquiFi Assistant</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="ArquiFi Assistant avatar with abstract gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzODmMm-t5iPQNaVGcquSjsWNsZpoL1tzAWpIEJcmQ7EaFnzgVSCfFBScdHn3Pr7uosyoCXEhI2BWOjhWhFbFt5ramMc_9X54uAePzEKyhIMcP5IS-GHgY1vjArGQkWdZkPfPmIZwjRc1QphOJJ_oa-cIEjYa1HcYOs6FXALZhOHz0Q6bhUlJcsAnj90occC3buaoHoqNtf1cM9xtIVC4puGFL-lCUIj6jcOwmrZTecAAolH8UxHYH3rw978_WbUjeGu_dS6DSMw23");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-white text-[#121012]">
+            Welcome to ArquiFi! I'm your personal assistant. You can ask me about missions, rewards, or anything else you'd like to know.
+          </p>
+</div>
+</div>
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-primary text-white">What is DeFi?</p>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="User avatar with abstract pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuACvNvHgnkPh3lwO8zRbz9TZXrwe0IlQN-eMuQgxR6AbjBVA0Q68MNP4yqcoZxSXcT97Fa1Ec77AP8QCGHGSk_h2FIBc1IzopDt7hOVoXHdqo-k2gQJ_cTtsRjmdoSBQ1TxayyzsJlwewD-TkLKZff7U6p3y95_6eZ6sEewblg4fD0GDwdKaNfqXsLfeLoulJ6IihncqIMOrvDy-vj3sgiEcTJSEqcSPdVlZ3oSKgopn6sqOtiAUFsovAqni_9ILAr_i98oUzQH1ath");'></div>
+</div>
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="ArquiFi Assistant avatar with abstract gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTTKykpl6UTOVlel6cUFQF8qzbgZWq2DcIv5HsUjO2Y8SgJRsTHPTfw8-K7O-uYvIy1HKVOWPoZr4LTI8X3h2Fb2KovBbps9NEK5QlRuPMHLpcPqLIR7SLrQgVzOViV_9e7aHkGmqQ8MlZaa33i-4iO6pIwFptnb6p-2UD3F1lJhXA-Ux8cmGRvcq1i8HIcTcyYdTlqdUerKLBe0ij8Ymt76n-gACdQ9W8KZiTdfBxyDaT9OrSBLP7bryzkEI6g8cL9ilwLx50m8-Z");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-lg px-4 py-3 bg-white text-[#121012]">
+                DeFi stands for Decentralized Finance. It's a new financial system built on blockchain technology. Would you like to watch a short tutorial?
+            </p>
+</div>
+</div>
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="ArquiFi Assistant avatar with abstract gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1X88uKEDeY8qlNw2W3nJ9Hh1Vsu65k1XReaTfmeDP09AC0Dq6pY68f_XNXE_oVSRYKIpoXfGSaw7etplM6Z0FjlHjgRlfTaBPoRGStIxMlRj2UdUXKgY1i-iDtVKX-Vo89vUgzhEhARiNf0qRb4_8x4-jauGe-Ro4x73XcUOPUGyU50T3dic9GH3B2xCKdEv7t_Jigf1oxed5207czR1-7vwRa74DAISZ-OFgZLkgq9aef-rfUEuQWrLXSVKq_D3NgiSsFBTm4PUE");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="flex items-center gap-2 px-4 py-3">
+<div class="size-2 bg-white/50 rounded-full animate-pulse"></div>
+<div class="size-2 bg-white/50 rounded-full animate-pulse [animation-delay:0.2s]"></div>
+<div class="size-2 bg-white/50 rounded-full animate-pulse [animation-delay:0.4s]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-[#121012] p-4">
+<div class="flex items-center gap-3 @container">
+<label class="flex flex-col min-w-40 h-12 flex-1">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full text-white focus:outline-0 focus:ring-0 border-none bg-[#413e40] focus:border-none h-full placeholder:text-white/60 px-5 text-base font-normal leading-normal" placeholder="Type your message" value=""/>
+</div>
+</label>
+<button class="flex items-center justify-center rounded-full size-12 bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</div>
+</div>
+//formato para que hablen los usuarios y el bot a usuario
+</body></html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Post - ArquiFi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0099ff",
+            "background-light": "#ffffff",
+            "background-dark": "#ffffff", 
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<button class="text-[#413E40] text-base font-normal leading-normal">Cancel</button>
+<button class="min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-5 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Post</span>
+</button>
+</div>
+<div class="flex-grow p-4">
+<!-- Composer -->
+<div class="flex items-start gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" data-alt="User's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAi2VsIXKTXDR9tnu4DudjyNNpx3a3r-jSSHmxhNVjR2WbIydcUujwCr_3VbXm4kn1VNP859m96xTymWEUXsGI8dLVyc4Q9XcoA331zUt3OjDmoPzZfBPDQ4zAGudVOOiPC1R7vttKIAKKy5MF3VLsIa8COUqoTiJDdhdVHtYN3rlov_w8D4w23xXeUtK8A8I9UTpveH3VPw7KUAxLC-qRzZ991DfN-bapW6IslswO65f3MCZeb9VSzy7sAX38sBUYYWm8jWEmvQY2y");'></div>
+<div class="flex-1 flex-col">
+<p class="text-[#121012] font-bold text-base mb-1">Username</p>
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-[#121012] focus:outline-0 focus:ring-0 border-0 bg-transparent h-auto placeholder:text-[#413E40] p-0 text-base font-normal leading-normal" placeholder="Share your thoughts on DeFi..." style="height: 200px;"></textarea>
+</div>
+</div>
+</div>
+<!-- Action Toolbar & Character Counter -->
+<div class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-[#E0E0E0] p-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-1.5">
+<span class="material-symbols-outlined text-[#413E40]">image</span>
+</button>
+<button class="flex items-center justify-center p-1.5">
+<span class="material-symbols-outlined text-[#413E40]">videocam</span>
+</button>
+<button class="flex items-center justify-center p-1.5">
+<span class="material-symbols-outlined text-[#413E40]">location_on</span>
+</button>
+</div>
+<p class="text-[#413E40] text-sm">280</p>
+</div>
+</div>
+</div>
+</body></html>

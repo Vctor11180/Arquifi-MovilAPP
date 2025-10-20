@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Game Leaderboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0099FF",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#121012",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden">
+<header class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">arrow_back</span>
+</div>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Rankings</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">search</span>
+</button>
+</div>
+</header>
+<div class="p-4 bg-background-dark sticky top-[72px] z-10">
+<div class="flex gap-3 overflow-x-auto pb-3">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All Games</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Puzzle</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Strategy</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Arcade</p>
+</div>
+</div>
+<div class="flex gap-3 overflow-x-auto">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All Time</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Weekly</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#413E40] pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">Daily</p>
+</div>
+</div>
+</div>
+<main class="flex flex-col gap-2 px-4 pb-4">
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-primary text-2xl font-bold w-8 text-center">1</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerOne" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmbNVP7WSyoDiDp-ykmsCZN7MkK9T8tNHr7zU1k0WoFrgcLWTp0XHzJejixmtbUS_FfCbpZBMCiW5j8MfeM1nFq_fAohJoEIU37UveiUqIxukcfBtbrE-A2AS4wFUwA3W3wUVTNC807gVulhZzJCRMQzeofBEP7rz4I1AhE_ePGGYPvTiHEm5PbYIBXQo0ygI4m8Ch2n_H9HK_CGthiRBWKBrkEaSWNsN4BEoXcG8i2fpVefTCidE8SepDimbWdtIoErUnwimH9sAj");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerOne</p>
+<p class="text-white text-base font-medium leading-normal">1,234,567</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl ring-2 ring-primary shadow-lg shadow-primary/30">
+<p class="text-primary text-2xl font-bold w-8 text-center">2</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for You" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD_wMneREOkbV-Gd2T3QsxMsFjEnB866lEj7Nx0PORA3e7sNDslP6Nri1He5ZPDh6NBu6VAd6XWf_PgKYKWRYyEYmAQCj823LwwhCdDlXSeEx-05nSWE1R-MjhKfPZZe-PkSlqQpdc27xQGbKTDbUVKKuVS3j-Lz9-MhYvJic4DFM0N7zSaISJJQPHbe8suZ7jmeFfer5vZX9DN4trpkKBhPTq4lLOEITIv1MfZqXXuVG3PBKVHPIQWI5dhgt9TZoZS87XKceN0mi8A");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">You</p>
+<p class="text-white text-base font-medium leading-normal">1,123,456</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-primary text-2xl font-bold w-8 text-center">3</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerThree" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDb5r-azc3qSQBnavp8BL1eCM2BdrxKnEhM-POWxc55419h3yXTHkI1ahybmqjC9z6tDuFAaMwYuYJgpmNovuDzhlivEzW8z4O0UwjCe0gDXCBLZgwfpww58uvi4iHua86Mxt6zz8xyxsYizd8Gu4WBs7XSqojrvBkNJMX-khb74ajcfO43DSHum9DDlgx-MEdQ5L6yAqlA3MB1B29PHlruCLEJR5ZU-U01AH-bDg-qjhMifq4cun6WTWTy1ham0GDsB3nZCUSiXnCn");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerThree</p>
+<p class="text-white text-base font-medium leading-normal">1,012,345</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-white text-2xl font-bold w-8 text-center">4</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerFour" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZzABVAQ0fEcW3Y87Juqu-jJX7_9P4K-kSXDk1kZcFVuivflR3DdFzVYRMXbckfdKPQVoie0PLjjLmR7RXdeFbZ9Wr3rqh99ha_c2DPk5APOSordkmS4WxkR7f-lUSR51AoU70DrWbiBfQlMFnMqIJ73f8pkkiIvFQ7aWhxjGYgEMJ6fD7r7DopnmIqGd6zrS9J58sltWQTGz_5_2g_dh_q0Wrh6ihBy6VnaBIf6UsmXFMSLiQ3TT9LY5B2aHj5LM7lJEfbUskyNdH");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerFour</p>
+<p class="text-white text-base font-medium leading-normal">987,654</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-white text-2xl font-bold w-8 text-center">5</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerFive" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxm5gnJpymo6VC5jB0z12IdQcrkySvfJoJQXULP1JNOJXoReT1iiga0itxif0Wxrs7zKmHNrN2CpqSvTQ0JTa1g5UQtRkZ7ObZZpqt-AmzTxYubqPtU9BYyWlWQ_AFNiF15xT6AxWlrwAje_DmM6s5dyvHKqexRU10ZSJM3yWkwz6aHOeHZJPIoYOb5-zBQdrS-HXhk7-w6sCkbUu3uAxc4tpMyKn3eEBc2Pv9XG4zmHRa6TaO4F8bpBN2VNi8EIN5EcP3RvtuA-ct");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerFive</p>
+<p class="text-white text-base font-medium leading-normal">876,543</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-white text-2xl font-bold w-8 text-center">6</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerSix" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5_N4-ELOaHDJsS0SI0qcWCM9D-e_mUMONbkDlzURhE3RWz_2sR8ZUaKpDqNkC7g-0ZrqmMzhDiBpcud9aovZYvnJlfZqZ189shrdRf4lXnMffULzG2Ht11hiK13oyU95JDW9EGeikyhjwsuRTiUEdI-khLf3M12cqc9QH97hqh0_92ypxVaY7QnDPLtDymsTcUG7jnjcgPcnEzrbcxxj95B798cBUVD9BZhyhyxi0R8AVJBmA1ko_j-MR6FkQGuJRt3wThN2IUDZB");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerSix</p>
+<p class="text-white text-base font-medium leading-normal">765,432</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-white text-2xl font-bold w-8 text-center">7</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerSeven" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCe23i-FtpwX3my89SNcev21_cijglreN9Kgb9TnIoDXx7K4qMuFpaBDAKpL9MusGfB_QEFM3kWMUfLq3G7H_X44HanpNlmSHlhXZtZNCrTtuMNro_JoLRYu6AmXYUcCFwGd-7k1aryhBxzmfjYfug5FaJrX9aXyLIlyInzz42NmdfyYPMhL_QaAcTNzGZWqEJezqbL5M_RzfABgyBZvo_Hds33mlZp3CDeeCQo6IaOfnHCRga8Z5ougSncbetp1Afd9MjpmfzHUC03");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerSeven</p>
+<p class="text-white text-base font-medium leading-normal">654,321</p>
+</div>
+<div class="flex items-center gap-4 bg-[#413E40] px-4 min-h-[72px] py-2 rounded-xl">
+<p class="text-white text-2xl font-bold w-8 text-center">8</p>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="User avatar for PlayerEight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMR5cyOJp1kv8m3PteFU8wMupP8iHQjhKyhv2BTqymTIq-SEuqJtVRbmB-ji13yXDJSTvmtiKWQLZq3Dp5b4_3CONgeJbGgVgGraEb17aPzUUh6pFimgWMnFyOl9eEJpvsm6ZLwrx3BTEuFIaq6JTikgze848yLuf365S5dajlSq4AM3JPkGHegNLm9kYSvyQfTc2oTZg-xBlLJ_E_4eZ6ax8nfJAmi3CXF87LTxSRZLeKob6U_VAPPYFRzxSpwxtdywR6l-ojQij_");'></div>
+<p class="text-white text-base font-medium leading-normal flex-1">PlayerEight</p>
+<p class="text-white text-base font-medium leading-normal">543,210</p>
+</div>
+</main>
+</div>
+</body></html>
